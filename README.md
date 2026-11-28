@@ -2,7 +2,6 @@
 
 RESTful Backend API for the **EventHub** Event Management & Ticketing Platform, built with **Node.js**, **Express**, **TypeScript**, and **Prisma ORM**.
 
-- **Live API**: [event-hub-api-seven.vercel.app](https://event-hub-api-seven.vercel.app)
 - **Frontend Repository**: [EventHub](https://github.com/AmrEmirate/EventHub)
 
 ## Key Features
